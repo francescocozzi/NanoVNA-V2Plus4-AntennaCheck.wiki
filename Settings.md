@@ -9,7 +9,8 @@ Main menu → **Settings**.
 - **IARU region**: 1 Europe/Africa, 2 Americas, 3 Asia/Pacific. Each press
   moves to the next. It sets the ham band edges and which bands exist.
 - **Messages**: the firmware log.
-- **About**: version.
+- **About**: version and credits; touch again for QR codes of this guide and of
+  [Buy Me a Coffee](https://buymeacoffee.com/francoz), to open them on your phone.
 - **Firmware update**: press twice to enter the bootloader, for [[Installing]].
 
 ## Band presets by region
