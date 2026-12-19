@@ -6,6 +6,11 @@ Main menu → **Settings**.
 
 - **Touch calibration**: tap the targets that appear.
 - **Screen**: normal or upside down.
+- **Theme** (v0.4.0-beta1 and later): **Dark** (yellow on black, the
+  default), **Day** (white, for reading in the sun) and **Night** (all red,
+  keeps your eyes used to the dark). Each press moves to the next and the
+  page redraws in the new colours. The QR codes in About stay black on white
+  in every theme.
 - **IARU region**: 1 Europe/Africa, 2 Americas, 3 Asia/Pacific. Each press
   moves to the next. It sets the ham band edges and which bands exist.
 - **Messages**: the firmware log.
@@ -34,6 +39,6 @@ These follow the IARU band plans; your national rules may be narrower.
 CB, Airband, MURS, marine VHF, PMR, GMRS/FRS, LoRa and ADS-B are in every region.
 
 ## Remembered at power-off
-IARU region, band, chart type, scan group, coax type and Custom VF, Coax Test
+IARU region, theme, band, chart type, scan group, coax type and Custom VF, Coax Test
 length, Tune Mode frequency and step. They are written to flash when you go back
 to the main menu, and only if something changed.
